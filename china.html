@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Китай — Гид по стране</title>
+  <meta name="description" content="Китай: образование, университеты и карта." />
+  <style>
+    :root {
+      --accent: #6a0dad;
+      --highlight: #ffd23f;
+      --muted: #6b6b6b;
+      --bg: #ffffff;
+      --radius: 14px;
+      --shadow: 0 6px 18px rgba(0,0,0,0.06);
+      font-family: "Inter", system-ui, sans-serif;
+      color: #111;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); display: flex; justify-content: center; padding: 40px 24px; }
+    .wrap { width: 100%; max-width: 1100px; }
+    .hero {
+      display: flex; align-items: center; gap: 32px; padding: 40px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(255,210,63,0.1), rgba(106,13,173,0.08));
+      box-shadow: var(--shadow);
+      flex-wrap: wrap; transition: all 0.3s ease;
+    }
+    .flag { width: 90px; height: 60px; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); flex-shrink: 0; }
+    .flag img { width: 100%; height: 100%; object-fit: cover; }
+    h1 { font-size: 36px; color: var(--accent); margin: 0 0 8px; }
+    .lead { color: var(--muted); font-size: 16px; margin: 0; line-height: 1.6; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .badge { background: #fffdf3; border: 1px solid rgba(255,210,63,0.6); padding: 8px 12px; border-radius: 10px; font-size: 14px; color: #333; transition: background 0.3s ease; }
+    .badge:hover { background: #fff5c2; }
+    .grid { display: grid; grid-template-columns: 1fr 340px; gap: 24px; margin-top: 24px; }
+    .card { background: #fff; border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); border: 1px solid rgba(106,13,173,0.08); transition: transform 0.2s ease; }
+    .card:hover { transform: translateY(-3px); }
+    .section-title { font-size: 20px; color: var(--accent); margin-bottom: 14px; }
+    .muted { color: var(--muted); font-size: 15px; line-height: 1.6; }
+    .facts { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+    .fact { flex: 1 1 140px; background: #fff9db; border: 1px solid rgba(255,210,63,0.4); border-radius: 10px; padding: 10px 12px; text-align: center; }
+    .fact strong { display: block; color: var(--accent); font-size: 15px; }
+    .attractions { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px,1fr)); gap: 16px; }
+    .place { border-radius: 12px; overflow: hidden; border: 1px solid rgba(106,13,173,0.15); background: #fff; display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .place:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(106,13,173,0.15); }
+    .place img { width: 100%; height: 160px; object-fit: cover; }
+    .place .body { padding: 12px 14px; }
+    iframe.map { width: 100%; height: 240px; border: 0; border-radius: 10px; }
+    footer { text-align: center; margin-top: 40px; color: var(--muted); font-size: 14px; }
+    @media (max-width:960px){.grid{grid-template-columns:1fr}.hero{text-align:center;justify-content:center}}
+    @media (max-width:600px){body{padding:20px 14px}h1{font-size:28px}.lead{font-size:15px}.card{padding:16px}.attractions{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="flag"><img src="./assets/images/chinatown.png" alt="Флаг Китая"></div>
+    <div>
+      <h1>Китай</h1>
+      <p class="lead">Огромная страна с быстро развивающейся системой высшего образования — сильные технические и научные школы, крупные исследовательские инвестиции.</p>
+      <div class="badges">
+        <div class="badge"><strong>Столица:</strong> Beijing</div>
+        <div class="badge"><strong>Язык:</strong> Chinese (Mandarin)</div>
+        <div class="badge"><strong>Валюта:</strong> CNY</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section>
+      <article class="card">
+        <h2 class="section-title">Обзор</h2>
+        <p class="muted">Китай быстро поднимается в мировых академических рейтингах. Страна предлагает масштабные исследовательские возможности и сильную подготовку в инженерных и точных науках.</p>
+        <div class="facts">
+          <div class="fact"><strong>Население</strong><div class="muted">~1.4 млрд</div></div>
+          <div class="fact"><strong>Площадь</strong><div class="muted">9 596 961 км²</div></div>
+          <div class="fact"><strong>Часовой пояс</strong><div class="muted">UTC+8</div></div>
+        </div>
+      </article>
+
+      <article class="card" style="margin-top:20px">
+        <h3 class="section-title">Лучшие университеты</h3>
+        <div class="attractions">
+          <div class="place">
+            <img src="./assets/images/shutterstock_522911992.webp" alt="Tsinghua University">
+            <div class="body"><strong>Tsinghua University</strong><div class="muted">Один из ведущих технических университетов Китая, сильные инженерные и научные программы.</div></div>
+          </div>
+          <div class="place">
+            <img src="./assets/images/Peking-University-library-evening-view-–-Blending-traditional-roof-style-with-modern-structure-lit-warmly-at-dusk-1024x768.webp" alt="Peking University">
+            <div class="body"><strong>Peking University</strong><div class="muted">Сильные гуманитарные и естественнонаучные школы, ведущие исследования и международное сотрудничество.</div></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <aside>
+      <div class="card">
+        <h3 class="section-title">Карта</h3>
+        <!-- bbox для Китая: left,bottom,right,top -->
+        <iframe class="map" src="https://www.openstreetmap.org/export/embed.html?bbox=73.5%2C18.0%2C135.1%2C53.6&amp;layer=mapnik" title="Карта Китая"></iframe>
+        <p class="muted">Китай очень большой — приблизьте карту к интересующему региону (Beijing, Shanghai и т.д.).</p>
+      </div>
+
+      <div class="card" style="margin-top:20px">
+        <h3 class="section-title">Полезно знать</h3>
+        <p class="muted"><strong>Телефонный код:</strong> +86<br><strong>Электричество:</strong> 220V / 50Hz</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer>© 2025 Гид по Китаю</footer>
+</div>
+</body>
+</html>
